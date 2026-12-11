@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Appointment Booking Engine",
+  "description": "Level 9 Java OOP hospital appointment booking architecture with externalized clinic configuration, structured error handling, execution timing metrics, and interactive clinical scheduling workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
